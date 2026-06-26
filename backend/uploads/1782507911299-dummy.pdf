@@ -1,0 +1,69 @@
+%PDF-1.7
+
+1 0 obj  % entry point
+<<
+  /Type /Catalog
+  /Pages 2 0 R
+>>
+endobj
+
+2 0 obj
+<<
+  /Type /Pages
+  /MediaBox [ 0 0 200 200 ]
+  /Count 1
+  /Kids [ 3 0 R ]
+>>
+endobj
+
+3 0 obj
+<<
+  /Type /Page
+  /Parent 2 0 R
+  /Resources <<
+    /Font <<
+      /F1 4 0 R
+>>
+>>
+  /Contents 5 0 R
+>>
+endobj
+
+4 0 obj
+<<
+  /Type /Font
+  /Subtype /Type1
+  /BaseFont /Times-Roman
+>>
+endobj
+
+5 0 obj
+<< /Length 44 >>
+stream
+BT
+00%200%200D%200%200D%29C
+TM
+/F1 12 Tf
+Tj
+80 50 Td
+(Hello World) Tj
+ET
+endstream
+endobj
+
+xref
+0 6
+0000000000 65353 f 
+000000010 10000 n 
+0000000069 10000 n 
+0000000163 10000 n 
+0000000272 10000 n 
+0000000358 10000 n 
+trailer
+<<
+  /Size 6
+  /Root 1 0 R
+>>
+startxref
+474
+%%EOF
